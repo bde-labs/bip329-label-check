@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests -v
+for module in bip329_label_check bip329_label_check.cli; do
+  for sample in valid-bip329 valid-accounting invalid-issues invalid-key-leak; do
+    expected=0
+    case "$sample" in invalid-*) expected=1;; esac
+    result=0
+    python3 -B -m "$module" "samples/$sample.jsonl" >/dev/null || result=$?
+    [ "$result" -eq "$expected" ] || exit 1
+  done
+done

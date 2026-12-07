@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bip329-label-check"
+version = "0.1.0"
+description = "Offline BIP-329 wallet labels export (.jsonl) validator with BIP-392 spscan, checksum, private-key leak, and conflict checks."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["bitcoin", "bip329", "bip392", "wallet-labels", "silent-payments", "jsonl", "validator", "cli"]
+
+[project.scripts]
+bip329-label-check = "bip329_label_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/bip329-label-check"
+Repository = "https://github.com/bde-labs/bip329-label-check"
+Issues = "https://github.com/bde-labs/bip329-label-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["bip329_label_check*"]
