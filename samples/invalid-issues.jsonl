@@ -1,0 +1,5 @@
+{"type":"addr","ref":"bc1q34aq5drpuwy3wgl9lhup9892qp6svr8ldzyy7p"}
+{"type":"output","ref":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa:0","spendable":"false"}
+{"type":"output","ref":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb:0","label":"A","spendable":false}
+{"type":"output","ref":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb:0","label":"B","spendable":true}
+{"type":"tx","ref":"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc","spendable":false,"origin":"wpkh([abcdefab])#abcd1234"}
